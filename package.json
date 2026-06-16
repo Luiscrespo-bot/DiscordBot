@@ -1,0 +1,17 @@
+{
+  "name": "discord-gemini-bot",
+  "version": "1.0.0",
+  "description": "A private Discord bot integrated with Google Gemini API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  }
+}
