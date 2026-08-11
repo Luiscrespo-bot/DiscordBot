@@ -109,7 +109,7 @@ Opciones:
 4. Abre PR apuntando a la rama principal.
 
 ## Licencia
-MIT © [Tu Nombre]
+MIT © LUIS CRESPO
 
 ## Agradecimientos
 - Discord.js (u otra librería que uses)
